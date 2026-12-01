@@ -11,3 +11,8 @@ env/
 # Sistema operacional
 .DS_Store
 Thumbs.db
+# Livros complementares: sincronizar apenas arquivos com licença de redistribuição verificada
+/PDF para me me acrescentar conhecimento junto da IA aqui no codex/*.pdf
+!/PDF para me me acrescentar conhecimento junto da IA aqui no codex/Dive-into-Deep-Learning-advanced-pytorch.pdf
+!/PDF para me me acrescentar conhecimento junto da IA aqui no codex/Dive-into-Deep-Learning-basics-pytorch.pdf
+!/PDF para me me acrescentar conhecimento junto da IA aqui no codex/UnderstandingDeepLearning_02_09_26_C.pdf
