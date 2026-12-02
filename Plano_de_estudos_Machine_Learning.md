@@ -1,6 +1,6 @@
-# Trilha prática de Machine Learning — Unidades 1 a 4
+# Módulo de Machine Learning — Etapa 7 do roteiro principal
 
-Este roteiro foi montado a partir dos 12 PDFs que estão nas pastas unidade 1, unidade 2, unidade 3 e unidade 4. A sequência respeita a ordem da sua disciplina e termina com um projeto treinado, avaliado e salvo.
+Este módulo aprofunda os 12 PDFs organizados em `Faculdade/periodo 4/unidade 1/` até `Faculdade/periodo 4/unidade 4/`. Ele contém um cronograma de dez semanas e práticas com Titanic e Wine. Use-o quando o [roteiro principal](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) indicar a Etapa 7.
 
 ## Como vamos estudar
 
@@ -19,7 +19,7 @@ O projeto prático principal será uma **IA clássica de Machine Learning para c
 
 ## Seu começo: concluir o curso que você já iniciou
 
-Vamos usar o curso da Programação Dinâmica como sua primeira trilha. Termine as 14 aulas na ordem em que aparecem no site. Na sequência, continue pelo cronograma de 10 semanas deste plano, que aprofunda os PDFs das Unidades 1 a 4 e usa os laboratórios que já estão prontos.
+O curso da Programação Dinâmica é sua primeira trilha. Termine as 14 aulas na ordem em que aparecem no site. Depois, volte ao [roteiro principal de estudos](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) e siga as etapas indicadas. Use este cronograma de 10 semanas e os laboratórios quando o roteiro principal chegar à Etapa 7; ele aprofunda os PDFs de Machine Learning e ensina os modelos com mais prática.
 
 O curso informa que tem 14 aulas e cerca de 14 horas de vídeo, e recomenda noções de Python. Como você está começando, não precisa abandonar o curso: faça as aulas conceituais normalmente e use o guia da pasta aulas/GUIA_DE_ESTUDO.md para revisar Python antes das partes com mais código. As aulas longas podem ser divididas em blocos de 25 a 40 minutos.
 
@@ -42,7 +42,7 @@ Se ainda não conseguir algum item, pratique pelo guia em aulas/GUIA_DE_ESTUDO.m
 - **machine_learning_pratico/**: exercícios guiados deste plano, com dados de Titanic e Wine. O arquivo machine_learning_pratico/README.md explica a ordem e como executar cada laboratório.
 - **[Google Colab](https://colab.research.google.com/)**: alternativa para abrir e executar arquivos .ipynb no navegador se o Jupyter local ainda não estiver configurado. Ao terminar, baixe o caderno e salve-o em aulas/.
 
-Depois de terminar o último vídeo, comece a Semana 1 do cronograma abaixo. Se já tiver visto algum conteúdo, não precisa assistir de novo: faça a prática correspondente e use o vídeo apenas para revisar uma dúvida.
+Depois de terminar o último vídeo, volte ao roteiro principal e siga a próxima etapa. Quando ele indicar a Etapa 7, comece a Semana 1 do cronograma abaixo. Se já tiver visto algum conteúdo, não precisa assistir de novo: faça a prática correspondente e use o vídeo apenas para revisar uma dúvida.
 ## Aulas em vídeo
 
 ### Trilha-base gratuita
@@ -273,84 +273,6 @@ Use **machine_learning_pratico/DIARIO_DE_ESTUDO.md** para marcar sessões, anota
 - [Ajuste de hiperparâmetros com GridSearchCV](https://scikit-learn.org/stable/modules/grid_search.html)
 - [Agrupamento e avaliação de clustering](https://scikit-learn.org/stable/modules/clustering.html)
 
-# Continuação: ampliar para Ciência de Dados e IA
+## Depois deste módulo
 
-O curso de vídeo e as quatro unidades formam uma boa primeira etapa de Machine Learning. Para construir uma formação mais ampla, avance por estas etapas com calma. Um currículo universitário de Ciência de Dados também combina programação, matemática, estatística, algoritmos e aprendizado de máquina; este roteiro de autoestudo ajuda a estudar esses assuntos, mas não concede diploma de graduação.
-
-## Etapa 1 — Fortalecer a base
-
-**Estude:** Python com funções, arquivos, módulos e depuração; SQL para buscar, filtrar, agrupar e combinar tabelas; estatística descritiva; probabilidade; álgebra com vetores e matrizes; e a intuição de derivadas e otimização.
-
-**Pratique:** escolha uma tabela simples, faça perguntas com SQL ou Pandas, calcule medidas como média e mediana e produza um gráfico. Tente prever a resposta antes de executar o código.
-
-**Avance quando conseguir:** abrir uma base, entender suas linhas e colunas, fazer uma consulta ou transformação simples e explicar o resultado sem depender de copiar cada comando.
-
-## Etapa 2 — Análise de dados e comunicação
-
-**Estude:** limpeza de dados, análise exploratória, visualização, amostragem, incerteza, testes de hipótese e a diferença entre correlação e causalidade.
-
-**Projeto:** use uma base pública para responder uma pergunta concreta. Entregue um notebook limpo, três gráficos úteis e um resumo de uma página que diga o que os dados mostram, o que não permitem concluir e quais limitações existem.
-
-**Avance quando conseguir:** contar a história dos dados para outra pessoa e apontar de onde veio cada conclusão.
-
-## Etapa 3 — Machine Learning além do primeiro curso
-
-**Estude:** regressão linear e logística, árvores de decisão, florestas aleatórias e boosting; depois, engenharia de atributos, classes desbalanceadas, regularização, validação cruzada, ajuste de parâmetros, calibração e interpretação de erros.
-
-**Projeto:** defina uma previsão, crie uma solução de referência simples, compare pelo menos três abordagens com a mesma divisão dos dados, escolha uma métrica coerente e examine exemplos que o modelo errou. Registre limitações e evite escolher o modelo pelo resultado do conjunto de teste.
-
-**Avance quando conseguir:** explicar por que escolheu aquela métrica e aquele modelo, e reproduzir a avaliação sem misturar treino, validação e teste.
-
-## Etapa 4 — Deep Learning e uma especialização em IA
-
-Comece esta etapa depois de ganhar segurança com Python e Machine Learning clássico. Aprenda tensores, conjuntos de dados e carregadores, camadas, função de perda, gradientes, otimização e o ciclo de treino e validação usando PyTorch.
-
-**Primeiro projeto:** treine uma rede pequena para classificar imagens ou textos; compare com uma solução simples e explique onde cada uma falha.
-
-Depois escolha **uma** área para aprofundar, sem tentar aprender tudo de uma vez:
-
-- **Linguagem e modelos de texto:** tokenização, embeddings, Transformers, busca em documentos, avaliação de respostas e limites de modelos de linguagem.
-- **Visão computacional:** imagens, convoluções, classificação e detecção.
-- **Séries temporais:** previsões no tempo, sazonalidade e validação respeitando a ordem cronológica.
-- **Sistemas de recomendação ou aprendizado por reforço:** escolha uma área quando surgir um problema que peça essas técnicas.
-
-O curso de PyTorch começa pelo fluxo completo de dados, modelo, otimização e salvamento. O curso de LLM da Hugging Face pede boa base de Python e recomenda estudar Deep Learning introdutório antes; por isso ele fica para depois, não como próximo passo imediato.
-
-## Etapa 5 — Construir algo que outra pessoa consiga usar
-
-Pegue um dos seus modelos e organize-o para outra pessoa executar: instruções claras, dados e fontes identificados, ambiente reproduzível, resultado esperado e limitações. Depois estude como disponibilizar uma demonstração simples e observar erros e mudanças nos dados de entrada.
-
-Não precisa começar por nuvem, GPUs caras ou sistemas complexos. Primeiro faça o projeto funcionar de forma reproduzível no seu computador ou no Colab.
-
-## Ética, cuidado e comunicação em todas as etapas
-
-Em cada projeto, pergunte:
-
-1. Os dados foram obtidos e podem ser usados para esse propósito?
-2. Há dados pessoais ou grupos que podem ser prejudicados?
-3. O modelo funciona pior para algum grupo ou tipo de exemplo?
-4. A métrica representa o que realmente importa para a decisão?
-5. Como você explicará a incerteza, os erros e os limites do resultado?
-
-Privacidade, vieses e impactos sociais não são um módulo para deixar só no fim: fazem parte de definir o problema e avaliar uma solução.
-
-## Portfólio de conclusão
-
-Guarde três projetos bem explicados, em vez de muitos notebooks sem contexto:
-
-1. **Análise:** uma pergunta respondida com consulta, gráficos e conclusão cuidadosa.
-2. **Machine Learning:** comparação de modelos com avaliação correta e análise de erros.
-3. **IA aplicada:** um modelo de Deep Learning ou linguagem, com exemplos de acertos, falhas, avaliação e limites.
-
-Para cada projeto, inclua problema, origem dos dados, passos, decisões, resultados, limitações e como reproduzir. Saber explicar uma falha vale mais do que esconder um resultado ruim.
-
-### Ritmo recomendado
-
-Mantenha a carga de 5 a 7 horas por semana do plano inicial, se ela couber na sua rotina. Em uma sessão, faça uma parte pequena: revise, estude um conceito, pratique no caderno e escreva o que entendeu. Só passe ao próximo assunto quando conseguir reproduzir a prática e explicar a ideia com suas palavras.
-
-### Leituras e cursos para as próximas etapas
-
-- [Currículo de Ciência da Computação, Economia e Ciência de Dados do MIT](https://www.eecs.mit.edu/academics/undergraduate-programs/curriculum/6-14-computer-science-economics-and-data-science/) — referência para ver como programação, matemática, estatística, algoritmos e dados se conectam.
-- [Ética da computação e IA no MIT](https://computing.mit.edu/computing-ai-education/common-ground/common-ground-subjects/) — vieses, privacidade e impactos sociais.
-- [PyTorch: guia básico passo a passo](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) — usar depois de se sentir confortável com Python e os conceitos iniciais de Deep Learning.
-- [Curso de LLMs da Hugging Face](https://huggingface.co/learn/llm-course/chapter1/1) — opção posterior para linguagem e modelos de texto; exige uma boa base de Python.
+Quando concluir as dez semanas e o desafio final, volte ao [roteiro principal](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) e continue pela próxima etapa. Este arquivo serve apenas para estudar Machine Learning; o roteiro principal organiza o restante da formação.

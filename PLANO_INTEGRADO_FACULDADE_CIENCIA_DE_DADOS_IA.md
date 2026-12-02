@@ -1,23 +1,40 @@
-# Plano integrado: Faculdade, Ciência de Dados e IA
+# Seu roteiro principal: Faculdade, Ciência de Dados e IA
 
-Este é o mapa geral para estudar usando o material da pasta `Faculdade`, o curso em vídeo que você já começou e os laboratórios existentes neste repositório. A ordem foi pensada para quem está começando: primeiro aprender a manipular dados e programar, depois analisar e organizar dados, e então estudar Machine Learning e IA.
+Este é o roteiro principal. Siga uma etapa de cada vez; você não precisa escolher entre vários planos nem abrir todas as pastas hoje. Ele organiza o curso em vídeo que você já começou, o material da pasta `Faculdade` e as práticas deste repositório. A ordem começa com programação e dados, avança para análise e bancos de dados, e só depois chega a Machine Learning e IA.
 
-O plano é uma trilha de autoestudo que complementa as disciplinas da faculdade. Você não precisa estudar todos os arquivos de uma vez nem dominar matemática antes de começar a praticar.
+O plano complementa as disciplinas da faculdade. Você não precisa estudar todos os arquivos de uma vez nem dominar matemática antes de começar a praticar.
 
-## Seu ponto de partida agora
+### Como usar este roteiro
 
-Você já começou **Introdução ao Aprendizado de Máquina — Programação Dinâmica**. Continue de onde parou e conclua as aulas na ordem do curso. Não precisa apagar nem refazer suas anotações.
+Leia apenas a seção da etapa em que você está. Cada etapa diz **o que abrir**, **o que aprender**, **qual exercício fazer** e **como saber se pode avançar**. Termine a prática e confira o critério antes de passar à próxima. A Etapa 8 é um apoio de matemática: consulte-a quando algum conceito matemático aparecer, sem precisar terminar esse conteúdo todo antes de estudar os outros assuntos. Se ficar com dúvida, volte ao exemplo menor.
 
-- Para cada vídeo, salve suas anotações e exercícios em `aulas/`.
-- Divida uma aula longa em blocos de 25 a 40 minutos.
-- Quando o código ficar difícil por causa de Python, consulte `aulas/GUIA_DE_ESTUDO.md`, pratique o conceito e depois retome o vídeo.
-- Terminada a trilha de vídeos, siga as etapas abaixo. Se uma aula já ensinou o assunto, use a prática como revisão em vez de assistir tudo de novo.
+## AGORA — termine o curso de vídeo que já começou
 
-O plano detalhado de Machine Learning continua em [Plano_de_estudos_Machine_Learning.md](Plano_de_estudos_Machine_Learning.md). Este arquivo organiza a trilha maior e indica quando usar aquele plano.
+Seu próximo passo é simples: continue **Introdução ao Aprendizado de Máquina — Programação Dinâmica** exatamente de onde parou e conclua as 14 aulas na ordem do curso. Não precisa apagar nem refazer suas anotações.
+
+### O que fazer na próxima sessão
+
+1. Abra o curso e retome o vídeo no ponto em que parou.
+2. Assista por 25 a 40 minutos; se a aula for curta, termine-a.
+3. Abra uma cópia sua em `aulas/` e execute o código em partes pequenas.
+4. Mude uma coisa no exemplo e veja o que acontece.
+5. Termine anotando: **o que aprendi**, **o que ainda não entendi** e **qual é minha próxima dúvida**.
+
+O [guia dos vídeos](aulas/GUIA_DE_ESTUDO.md) traz os exercícios específicos para cada uma das 14 aulas. Se o Python atrapalhar, pause o vídeo e use a revisão de Python desse guia; depois volte ao curso.
+
+**Depois das 14 aulas:** volte aqui e comece a Etapa 1. Por enquanto, não precisa começar os outros materiais da faculdade em paralelo.
+
+O [plano detalhado de Machine Learning](Plano_de_estudos_Machine_Learning.md) é um material de consulta para a Etapa 7. Você não precisa abri-lo agora; ele aprofunda os PDFs e os laboratórios quando chegar a hora.
+
+### Em uma frase, qual é a ordem?
+
+**Vídeos que você já começou → programação e dados básicos → SQL e análise de dados → preparação e comunicação → bancos de dados e estruturas de dados → Machine Learning → Deep Learning.**
+
+Termos que aparecem no roteiro: **SQL** é uma linguagem para consultar bancos de dados; **análise exploratória** é investigar uma tabela antes de tirar conclusões; **pré-processamento** é corrigir e preparar os dados; **BI** reúne análises e painéis para apoiar decisões; **Machine Learning** treina modelos para encontrar padrões nos dados.
 
 ## Como estudar cada assunto
 
-Use este ciclo em cada sessão, mesmo quando estiver estudando por PDF:
+Quando começar as etapas seguintes, use este ciclo em cada sessão, mesmo quando estudar por PDF:
 
 1. **Pergunte:** que problema este assunto resolve? Escreva uma pergunta simples.
 2. **Estude um trecho curto:** leia algumas páginas ou assista a uma parte da aula. Não tente decorar tudo.
@@ -154,13 +171,19 @@ Estude matemática aos poucos, junto dos assuntos que a usam. Não deixe esta et
 
 ### Etapa 9 — Deep Learning e uma especialização
 
-Comece quando estiver confortável com Python, avaliação de Machine Learning e a ideia de treinar um modelo. Use as leituras complementares deste repositório de forma gradual, começando pelo material introdutório de Deep Learning e deixando os textos avançados para depois.
+Comece quando estiver confortável com Python, avaliação de Machine Learning e a ideia de treinar um modelo. Use as leituras complementares deste repositório de forma gradual, começando pelo material introdutório de Deep Learning e deixando os textos avançados para depois. Como material de apoio, consulte o [tutorial básico oficial do PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html). O [curso de LLMs da Hugging Face](https://huggingface.co/learn/llm-course/chapter1/1) fica para depois de ganhar segurança com Python e Deep Learning.
 
 **Aprenda:** tensores, camadas, função de perda, gradientes, otimizadores, divisão entre treino e validação e como conferir se o modelo está aprendendo ou decorando os exemplos.
 
-Depois escolha uma área para seu primeiro projeto: linguagem, visão computacional, séries temporais ou recomendação. Faça um projeto pequeno e compare-o com uma solução mais simples. Não tente aprender todas as especializações ao mesmo tempo.
+**Projeto:** treine uma rede pequena para classificar imagens ou textos. Compare com uma solução mais simples, confira alguns exemplos que o modelo errou e escreva o que ainda não consegue resolver. Depois escolha uma área para continuar: linguagem, visão computacional, séries temporais ou recomendação. Não tente aprender todas ao mesmo tempo.
 
 **Avance quando conseguir:** treinar uma rede pequena, medir seu desempenho em dados separados e mostrar exemplos em que acerta e falha.
+
+## Em todos os projetos: cuidado e portfólio
+
+Antes de apresentar um projeto, registre de onde vieram os dados, se podem ser usados para esse fim, quais grupos podem ser afetados e quais são os limites das conclusões. Não exponha informações pessoais.
+
+Guarde três projetos bem explicados: uma análise de dados, uma comparação de modelos de Machine Learning e um projeto de IA aplicada. Para cada um, escreva a pergunta, a origem dos dados, como executar, o que descobriu, os erros e as limitações.
 
 ## Como saber se uma etapa terminou
 

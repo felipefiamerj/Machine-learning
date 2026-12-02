@@ -1,20 +1,23 @@
-# Estudos de Machine Learning e Inteligência Artificial
+# Seu estudo de Ciência de Dados e IA — comece aqui
 
-Roteiro de estudo para iniciantes, com materiais da faculdade, aulas em vídeo, anotações e laboratórios em Python.
+Este README é só a porta de entrada; não é outro plano de estudos. Você não precisa abrir todos os arquivos nem estudar todos os assuntos ao mesmo tempo. O roteiro principal orienta uma etapa por vez.
 
-## Por onde começar
+## O que fazer agora
 
-1. Comece pelo [plano integrado da faculdade, Ciência de Dados e IA](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md).
-2. Use o [plano detalhado de Machine Learning](Plano_de_estudos_Machine_Learning.md) quando chegar à etapa de modelos.
-3. Acompanhe as videoaulas e salve seus cadernos em [aulas](aulas/). O [guia para estudar cada vídeo](aulas/GUIA_DE_ESTUDO.md) inclui uma revisão de Python.
-4. Faça os exercícios práticos em [machine_learning_pratico](machine_learning_pratico/README.md).
-5. Registre dúvidas e progresso no [diário de estudo](machine_learning_pratico/DIARIO_DE_ESTUDO.md).
+1. Abra o [único roteiro principal](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md).
+2. Na seção **AGORA**, continue o curso de vídeo da Programação Dinâmica do ponto em que parou.
+3. Faça uma cópia da prática de cada aula em [aulas](aulas/), seguindo o [guia passo a passo dos vídeos](aulas/GUIA_DE_ESTUDO.md).
+4. Quando concluir as 14 aulas, volte ao plano principal e comece a **Etapa 1**. Ele vai orientar a próxima matéria e a prática.
+
+## Para que serve cada arquivo
+
+- **Plano integrado:** seu roteiro principal. Mostra a ordem dos assuntos, o material da faculdade, a prática e quando avançar.
+- **Guia em `aulas/`:** use enquanto acompanha cada vídeo.
+- **Módulo de Machine Learning:** cronograma detalhado para consultar só quando o roteiro principal chegar à Etapa 7.
+- **Laboratórios em `machine_learning_pratico/`:** exercícios guiados de Machine Learning para usar nessa mesma etapa.
 
 Os materiais da faculdade estão organizados por período e unidade na pasta local `Faculdade/`.
-## Leituras complementares
 
-Veja o [guia de leitura](PDF%20para%20me%20me%20acrescentar%20conhecimento%20junto%20da%20IA%20aqui%20no%20codex/LEIA-ME.md) para a ordem recomendada dos livros e as fontes oficiais.
+## Sincronização com o GitHub
 
-## Sincronizar pelo VS Code
-
-Este projeto configura o VS Code para enviar automaticamente cada **commit** ao GitHub. Salvar um arquivo ainda não cria um commit: na aba **Controle do Código-Fonte**, escreva uma mensagem e clique em **Commit**; o envio acontece depois. Em outro computador, abra o clone e use **Sync Changes** para baixar as atualizações. Faça login no GitHub em cada computador.
+Salvar um arquivo ainda não o envia. Para sincronizar pelo VS Code, escreva uma mensagem na aba **Controle do Código-Fonte** e clique em **Commit**; depois, use **Sync Changes** se o envio não acontecer automaticamente. Em outro computador, abra o clone e use **Sync Changes** para baixar as atualizações. Faça login no GitHub em cada computador.
