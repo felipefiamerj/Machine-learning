@@ -1,0 +1,30 @@
+# 📊 Dashboard Corporativo em Python
+
+Projeto de dashboard interativo desenvolvido com Python e Streamlit para análise de indicadores de:
+- 📦 Produção
+- 📊 Vendas
+- 👥 Recursos Humanos
+
+## 🎯 Objetivo
+Oferecer uma visualização consolidada de dados empresariais, auxiliando a tomada de decisão por meio de KPIs, filtros interativos e gráficos dinâmicos.
+
+## 🛠️ Tecnologias
+- Python  
+- Pandas  
+- Streamlit  
+- Plotly  
+
+## ⚙️ Funcionalidades
+- Filtro por período
+- KPIs no topo do dashboard
+- Abas por área (Operações, Comercial, Pessoas)
+- Exportação de dados filtrados em CSV
+- Interface amigável para análise exploratória
+
+## ▶️ Como executar
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run src/app.py

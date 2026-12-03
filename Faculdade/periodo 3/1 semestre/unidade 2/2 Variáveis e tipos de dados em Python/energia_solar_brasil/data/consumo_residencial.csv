@@ -1,0 +1,501 @@
+id_residencia,cidade,moradores,consumo_kwh_mensal
+1,Salvador,4,420.62
+2,Salvador,4,434.04
+3,São Paulo,4,293.77
+4,Rio de Janeiro,6,138.82
+5,Rio de Janeiro,4,170.92
+6,Salvador,1,385.89
+7,Rio de Janeiro,1,208.6
+8,Curitiba,6,395.78
+9,Rio de Janeiro,6,101.13
+10,Rio de Janeiro,4,268.64
+11,Salvador,6,86.61
+12,São Paulo,4,294.73
+13,Salvador,6,99.12
+14,São Paulo,4,213.67
+15,Rio de Janeiro,6,384.53
+16,São Paulo,4,194.82
+17,São Paulo,6,86.77
+18,Rio de Janeiro,3,387.52
+19,Belo Horizonte,5,298.77
+20,Curitiba,6,319.6
+21,Salvador,3,98.88
+22,São Paulo,5,179.32
+23,Curitiba,2,132.58
+24,Rio de Janeiro,6,298.43
+25,Salvador,3,423.3
+26,Rio de Janeiro,3,139.24
+27,Rio de Janeiro,6,199.57
+28,Rio de Janeiro,6,433.8
+29,Belo Horizonte,6,236.25
+30,Salvador,1,178.52
+31,Belo Horizonte,5,150.95
+32,Rio de Janeiro,5,220.91
+33,Salvador,5,156.24
+34,Rio de Janeiro,6,423.42
+35,Rio de Janeiro,4,266.9
+36,Salvador,3,106.81
+37,Rio de Janeiro,3,91.55
+38,Curitiba,5,405.26
+39,Curitiba,2,434.81
+40,Belo Horizonte,6,422.38
+41,Belo Horizonte,3,421.29
+42,São Paulo,3,385.75
+43,Belo Horizonte,2,234.07
+44,Salvador,4,424.84
+45,São Paulo,6,166.73
+46,Rio de Janeiro,2,153.51
+47,Salvador,3,97.51
+48,São Paulo,5,227.31
+49,Salvador,3,322.88
+50,Salvador,2,264.5
+51,Rio de Janeiro,3,318.42
+52,São Paulo,4,273.29
+53,Belo Horizonte,1,346.99
+54,São Paulo,2,271.22
+55,Salvador,3,143.55
+56,Belo Horizonte,3,347.85
+57,Salvador,3,176.0
+58,Salvador,1,267.93
+59,Salvador,6,380.9
+60,Curitiba,5,325.4
+61,Curitiba,4,253.39
+62,São Paulo,4,365.35
+63,Belo Horizonte,3,100.16
+64,Rio de Janeiro,4,330.04
+65,São Paulo,4,89.73
+66,São Paulo,4,153.89
+67,Belo Horizonte,6,253.64
+68,Rio de Janeiro,4,126.74
+69,Curitiba,4,348.45
+70,Rio de Janeiro,3,325.64
+71,Belo Horizonte,1,358.2
+72,Rio de Janeiro,3,187.56
+73,Salvador,1,309.52
+74,Rio de Janeiro,5,260.96
+75,Rio de Janeiro,3,369.77
+76,Belo Horizonte,4,150.3
+77,São Paulo,2,412.42
+78,Curitiba,4,124.68
+79,Curitiba,1,189.11
+80,Salvador,2,447.55
+81,Curitiba,3,437.59
+82,Salvador,6,219.81
+83,Rio de Janeiro,3,324.27
+84,Rio de Janeiro,6,263.3
+85,Salvador,3,157.26
+86,São Paulo,2,262.55
+87,Curitiba,6,210.34
+88,Curitiba,5,273.01
+89,Belo Horizonte,1,209.28
+90,Rio de Janeiro,4,247.07
+91,São Paulo,3,158.89
+92,Rio de Janeiro,2,184.96
+93,Curitiba,2,419.99
+94,Salvador,3,178.64
+95,Belo Horizonte,5,378.68
+96,Salvador,6,405.72
+97,Curitiba,3,98.97
+98,Belo Horizonte,2,123.62
+99,Salvador,4,218.58
+100,Curitiba,4,89.22
+101,São Paulo,3,117.67
+102,Curitiba,4,84.31
+103,Rio de Janeiro,6,338.68
+104,Belo Horizonte,4,241.57
+105,Belo Horizonte,4,88.39
+106,Salvador,2,99.87
+107,Belo Horizonte,5,387.69
+108,São Paulo,3,399.38
+109,São Paulo,2,146.94
+110,Rio de Janeiro,3,363.46
+111,São Paulo,6,442.37
+112,Salvador,4,135.85
+113,Belo Horizonte,3,246.54
+114,São Paulo,6,283.01
+115,Salvador,6,88.4
+116,Salvador,3,134.84
+117,Belo Horizonte,2,189.95
+118,São Paulo,3,246.85
+119,Rio de Janeiro,1,274.75
+120,Belo Horizonte,1,420.4
+121,São Paulo,6,399.65
+122,São Paulo,2,280.29
+123,Salvador,1,108.62
+124,São Paulo,5,347.53
+125,Salvador,1,138.69
+126,Belo Horizonte,2,440.46
+127,Curitiba,2,336.0
+128,Belo Horizonte,4,265.13
+129,São Paulo,3,415.69
+130,São Paulo,1,383.67
+131,Curitiba,2,417.81
+132,Belo Horizonte,2,278.11
+133,São Paulo,3,240.15
+134,São Paulo,1,220.97
+135,Salvador,6,145.66
+136,Rio de Janeiro,2,306.96
+137,Rio de Janeiro,2,138.42
+138,São Paulo,3,381.5
+139,Belo Horizonte,1,277.08
+140,São Paulo,1,354.63
+141,Curitiba,4,349.21
+142,Rio de Janeiro,3,412.76
+143,Curitiba,5,91.48
+144,Belo Horizonte,3,439.44
+145,Rio de Janeiro,1,113.75
+146,Rio de Janeiro,1,448.0
+147,Rio de Janeiro,4,300.03
+148,Belo Horizonte,5,323.85
+149,São Paulo,6,326.34
+150,Belo Horizonte,6,233.06
+151,Belo Horizonte,4,422.64
+152,São Paulo,2,209.35
+153,Belo Horizonte,3,368.71
+154,São Paulo,1,413.39
+155,Belo Horizonte,4,295.33
+156,Rio de Janeiro,4,263.83
+157,Salvador,4,106.81
+158,São Paulo,1,168.57
+159,Belo Horizonte,6,150.16
+160,São Paulo,2,419.86
+161,São Paulo,3,258.69
+162,Rio de Janeiro,2,390.64
+163,Curitiba,5,99.14
+164,São Paulo,2,140.39
+165,Belo Horizonte,3,360.56
+166,São Paulo,6,432.66
+167,Rio de Janeiro,6,107.65
+168,São Paulo,3,83.19
+169,Curitiba,4,270.03
+170,Rio de Janeiro,2,301.12
+171,São Paulo,5,345.53
+172,Belo Horizonte,3,219.67
+173,São Paulo,4,100.83
+174,Belo Horizonte,1,342.48
+175,Salvador,5,179.9
+176,Rio de Janeiro,4,361.48
+177,Rio de Janeiro,6,198.12
+178,Belo Horizonte,6,394.29
+179,Belo Horizonte,5,400.74
+180,Belo Horizonte,5,105.8
+181,Belo Horizonte,2,239.1
+182,Rio de Janeiro,5,91.28
+183,São Paulo,5,143.97
+184,Belo Horizonte,4,244.49
+185,Salvador,1,195.94
+186,Curitiba,1,342.03
+187,Salvador,1,84.94
+188,Rio de Janeiro,5,214.57
+189,Salvador,4,323.24
+190,Salvador,6,161.44
+191,Salvador,1,369.76
+192,São Paulo,1,221.64
+193,Belo Horizonte,1,196.34
+194,Belo Horizonte,5,326.34
+195,São Paulo,5,237.59
+196,Curitiba,3,357.72
+197,Salvador,5,278.31
+198,Curitiba,6,81.15
+199,Curitiba,2,131.8
+200,Rio de Janeiro,2,399.52
+201,São Paulo,5,153.51
+202,Rio de Janeiro,4,409.31
+203,Curitiba,5,403.6
+204,Salvador,5,254.41
+205,Rio de Janeiro,5,198.02
+206,Rio de Janeiro,5,174.06
+207,Belo Horizonte,2,321.93
+208,Curitiba,3,385.38
+209,São Paulo,1,333.23
+210,São Paulo,5,300.47
+211,São Paulo,3,339.48
+212,São Paulo,2,335.59
+213,Salvador,2,261.76
+214,Rio de Janeiro,3,401.21
+215,Belo Horizonte,3,155.05
+216,Rio de Janeiro,1,447.97
+217,Belo Horizonte,5,164.6
+218,Rio de Janeiro,4,229.52
+219,Rio de Janeiro,5,155.54
+220,Curitiba,4,164.12
+221,Salvador,2,316.12
+222,Belo Horizonte,5,276.85
+223,Rio de Janeiro,5,202.58
+224,Salvador,2,360.48
+225,Belo Horizonte,5,115.04
+226,Salvador,1,327.35
+227,Salvador,5,307.97
+228,São Paulo,2,124.69
+229,São Paulo,5,399.16
+230,Belo Horizonte,3,150.71
+231,São Paulo,1,413.6
+232,Belo Horizonte,5,417.52
+233,Belo Horizonte,2,266.6
+234,Salvador,2,195.46
+235,São Paulo,4,399.31
+236,Belo Horizonte,5,90.95
+237,Belo Horizonte,1,426.87
+238,São Paulo,1,356.7
+239,São Paulo,3,418.44
+240,Curitiba,3,309.82
+241,Salvador,4,204.24
+242,Belo Horizonte,4,434.83
+243,Belo Horizonte,1,184.61
+244,São Paulo,5,174.83
+245,Salvador,2,261.05
+246,Belo Horizonte,1,259.53
+247,Belo Horizonte,3,113.51
+248,Belo Horizonte,3,337.93
+249,Belo Horizonte,6,207.18
+250,São Paulo,5,243.72
+251,Rio de Janeiro,2,88.67
+252,Rio de Janeiro,1,142.7
+253,Curitiba,1,308.04
+254,Curitiba,5,203.95
+255,São Paulo,3,123.21
+256,Belo Horizonte,6,330.85
+257,Salvador,2,314.09
+258,Salvador,5,167.06
+259,Rio de Janeiro,4,423.05
+260,São Paulo,3,420.07
+261,Belo Horizonte,3,151.27
+262,São Paulo,3,110.06
+263,Belo Horizonte,3,112.14
+264,Salvador,6,439.95
+265,Salvador,2,274.83
+266,Belo Horizonte,6,229.17
+267,Rio de Janeiro,1,178.95
+268,São Paulo,6,85.75
+269,Belo Horizonte,5,253.93
+270,Rio de Janeiro,6,273.53
+271,Rio de Janeiro,1,188.63
+272,Belo Horizonte,1,323.1
+273,São Paulo,2,127.03
+274,Rio de Janeiro,3,175.27
+275,Rio de Janeiro,1,341.88
+276,Salvador,6,368.11
+277,São Paulo,5,320.23
+278,São Paulo,4,146.13
+279,Curitiba,2,314.97
+280,Salvador,1,274.83
+281,Rio de Janeiro,6,438.49
+282,Rio de Janeiro,1,178.58
+283,Belo Horizonte,6,391.98
+284,São Paulo,6,198.51
+285,Salvador,5,357.28
+286,Salvador,5,412.34
+287,Belo Horizonte,6,261.44
+288,Salvador,6,318.74
+289,Rio de Janeiro,2,243.7
+290,São Paulo,2,441.9
+291,São Paulo,4,96.49
+292,Salvador,1,156.21
+293,Rio de Janeiro,1,409.83
+294,Curitiba,5,235.18
+295,Salvador,6,146.05
+296,Salvador,6,213.74
+297,Salvador,2,289.51
+298,Rio de Janeiro,4,248.78
+299,Salvador,1,143.59
+300,Salvador,4,441.53
+301,Belo Horizonte,3,449.96
+302,Rio de Janeiro,5,445.79
+303,Salvador,6,116.77
+304,Belo Horizonte,5,364.44
+305,Salvador,6,342.41
+306,Salvador,2,302.28
+307,Curitiba,6,295.53
+308,Rio de Janeiro,1,377.94
+309,Curitiba,4,313.08
+310,Rio de Janeiro,6,135.93
+311,Belo Horizonte,5,321.2
+312,Belo Horizonte,3,429.78
+313,Salvador,6,300.36
+314,São Paulo,6,252.86
+315,Salvador,1,418.96
+316,Curitiba,2,314.03
+317,Rio de Janeiro,4,158.59
+318,Curitiba,1,81.14
+319,Salvador,6,236.15
+320,Salvador,5,311.64
+321,Salvador,1,441.38
+322,Salvador,3,88.2
+323,Belo Horizonte,1,394.01
+324,Rio de Janeiro,5,128.84
+325,Belo Horizonte,3,315.03
+326,Belo Horizonte,6,350.28
+327,Belo Horizonte,3,271.18
+328,Salvador,6,223.97
+329,Salvador,3,322.01
+330,Rio de Janeiro,5,331.71
+331,Salvador,3,323.34
+332,Salvador,3,320.63
+333,Rio de Janeiro,6,254.23
+334,Salvador,2,399.05
+335,Belo Horizonte,4,84.45
+336,Belo Horizonte,3,266.83
+337,Belo Horizonte,1,191.42
+338,Salvador,3,182.88
+339,São Paulo,6,343.54
+340,Curitiba,2,360.6
+341,São Paulo,5,385.59
+342,Salvador,4,383.14
+343,Rio de Janeiro,6,119.72
+344,Salvador,5,335.36
+345,Belo Horizonte,3,155.46
+346,Curitiba,1,444.97
+347,Salvador,6,435.94
+348,Curitiba,6,163.48
+349,Salvador,3,255.65
+350,Belo Horizonte,6,315.6
+351,São Paulo,2,286.26
+352,Salvador,2,381.7
+353,Curitiba,6,150.04
+354,São Paulo,5,213.2
+355,Curitiba,4,242.59
+356,Curitiba,4,315.97
+357,Belo Horizonte,4,207.8
+358,Belo Horizonte,4,389.03
+359,São Paulo,5,228.71
+360,Curitiba,2,156.62
+361,Salvador,4,385.17
+362,Curitiba,5,415.26
+363,Curitiba,1,177.27
+364,São Paulo,4,289.58
+365,Rio de Janeiro,4,391.93
+366,São Paulo,1,153.34
+367,Belo Horizonte,5,378.85
+368,Belo Horizonte,4,387.32
+369,Curitiba,6,243.51
+370,Belo Horizonte,4,129.84
+371,Curitiba,4,368.79
+372,Curitiba,6,200.03
+373,Belo Horizonte,5,327.14
+374,Belo Horizonte,1,241.07
+375,Salvador,5,444.1
+376,Rio de Janeiro,2,315.67
+377,Curitiba,1,204.22
+378,Salvador,6,340.97
+379,São Paulo,2,223.19
+380,Curitiba,3,345.74
+381,Salvador,3,198.77
+382,Curitiba,1,330.2
+383,Curitiba,3,265.89
+384,Belo Horizonte,2,154.72
+385,São Paulo,3,341.81
+386,Curitiba,2,349.57
+387,Salvador,4,394.6
+388,São Paulo,3,238.47
+389,Salvador,3,133.35
+390,Salvador,5,113.23
+391,Salvador,1,211.17
+392,Belo Horizonte,1,212.09
+393,Belo Horizonte,2,410.3
+394,Curitiba,1,93.8
+395,São Paulo,5,218.59
+396,Salvador,3,371.8
+397,Salvador,6,193.81
+398,Salvador,5,112.14
+399,Salvador,1,292.23
+400,São Paulo,6,383.69
+401,Salvador,5,83.03
+402,Curitiba,5,189.76
+403,Salvador,4,294.04
+404,Salvador,5,135.82
+405,Rio de Janeiro,4,283.0
+406,Salvador,4,275.5
+407,Curitiba,5,432.28
+408,Belo Horizonte,6,436.96
+409,Rio de Janeiro,1,212.45
+410,Curitiba,4,415.09
+411,Belo Horizonte,5,171.8
+412,Salvador,3,83.43
+413,São Paulo,2,257.17
+414,Belo Horizonte,6,171.89
+415,Salvador,5,362.53
+416,Curitiba,1,417.57
+417,Salvador,6,151.74
+418,Salvador,5,414.31
+419,Curitiba,6,266.41
+420,Rio de Janeiro,1,216.71
+421,Curitiba,1,117.9
+422,Curitiba,4,205.33
+423,Rio de Janeiro,4,331.66
+424,Belo Horizonte,6,256.25
+425,Curitiba,4,106.31
+426,São Paulo,3,300.15
+427,São Paulo,4,374.38
+428,São Paulo,3,219.05
+429,Salvador,6,368.11
+430,Curitiba,5,366.44
+431,Rio de Janeiro,3,200.69
+432,Belo Horizonte,3,369.97
+433,Belo Horizonte,2,187.88
+434,São Paulo,1,176.8
+435,São Paulo,4,85.86
+436,Salvador,4,251.07
+437,São Paulo,2,419.9
+438,Curitiba,5,178.02
+439,Belo Horizonte,2,344.9
+440,Rio de Janeiro,1,145.46
+441,Salvador,4,187.32
+442,Curitiba,3,147.65
+443,Salvador,1,257.92
+444,Rio de Janeiro,3,89.46
+445,Curitiba,2,260.59
+446,Belo Horizonte,2,223.74
+447,Curitiba,2,291.4
+448,São Paulo,3,314.22
+449,Rio de Janeiro,2,205.99
+450,Curitiba,6,352.32
+451,São Paulo,1,378.61
+452,Salvador,1,185.65
+453,Salvador,3,284.08
+454,Salvador,3,192.09
+455,Curitiba,4,433.89
+456,Curitiba,1,132.58
+457,São Paulo,4,207.54
+458,Belo Horizonte,1,345.11
+459,Curitiba,5,181.55
+460,Salvador,5,171.4
+461,Curitiba,6,275.38
+462,São Paulo,5,188.39
+463,Rio de Janeiro,1,195.62
+464,Curitiba,4,379.89
+465,Rio de Janeiro,3,181.02
+466,São Paulo,3,414.2
+467,Rio de Janeiro,6,190.97
+468,Curitiba,2,138.22
+469,São Paulo,4,342.37
+470,Rio de Janeiro,4,247.37
+471,Salvador,1,328.72
+472,Belo Horizonte,2,288.7
+473,Curitiba,2,424.53
+474,Rio de Janeiro,5,411.85
+475,Salvador,4,147.71
+476,Rio de Janeiro,5,181.48
+477,Curitiba,1,324.14
+478,Salvador,3,218.35
+479,Salvador,4,255.29
+480,São Paulo,2,213.36
+481,Curitiba,2,432.91
+482,São Paulo,5,84.44
+483,Curitiba,4,445.46
+484,Salvador,5,145.41
+485,São Paulo,3,149.57
+486,Curitiba,5,349.32
+487,Salvador,3,340.99
+488,São Paulo,3,434.4
+489,Salvador,3,128.92
+490,Belo Horizonte,6,100.3
+491,São Paulo,4,156.36
+492,São Paulo,5,144.82
+493,Belo Horizonte,5,428.44
+494,São Paulo,5,212.93
+495,Salvador,6,377.75
+496,Salvador,3,274.97
+497,Salvador,3,372.28
+498,São Paulo,5,283.3
+499,Curitiba,4,399.86
+500,Curitiba,4,162.59
