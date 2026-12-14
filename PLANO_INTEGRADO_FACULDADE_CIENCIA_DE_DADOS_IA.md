@@ -20,7 +20,7 @@ Seu próximo passo é simples: continue **Introdução ao Aprendizado de Máquin
 4. Mude uma coisa no exemplo e veja o que acontece.
 5. Termine anotando: **o que aprendi**, **o que ainda não entendi** e **qual é minha próxima dúvida**.
 
-O [guia dos vídeos](aulas/GUIA_DE_ESTUDO.md) traz os exercícios específicos para cada uma das 14 aulas. Se o Python atrapalhar, pause o vídeo e use a revisão de Python desse guia; depois volte ao curso.
+O [guia dos vídeos](aulas/Explicações/GUIA_DE_ESTUDO.md) traz os exercícios específicos para cada uma das 14 aulas. Se o Python atrapalhar, pause o vídeo e use a revisão de Python desse guia; depois volte ao curso.
 
 **Depois das 14 aulas:** volte aqui e comece a Etapa 1. Por enquanto, não precisa começar os outros materiais da faculdade em paralelo.
 
@@ -59,7 +59,7 @@ Se tiver menos tempo, reduza o número de sessões. Mantenha a ordem e avance qu
 
 ### Etapa 1 — Terminar a introdução e firmar Python básico
 
-**Use:** curso de vídeo em andamento; `aulas/GUIA_DE_ESTUDO.md`; material de Python em `Faculdade/periodo 3/1 semestre/unidade 2/2 Variáveis e tipos de dados em Python/`.
+**Use:** curso de vídeo em andamento; `aulas/Explicações/GUIA_DE_ESTUDO.md`; material de Python em `Faculdade/periodo 3/1 semestre/unidade 2/2 Variáveis e tipos de dados em Python/`.
 
 **Aprenda:** variáveis, tipos, texto e números, listas, condições, repetições, funções, importação de bibliotecas, leitura de arquivos e como investigar uma mensagem de erro.
 

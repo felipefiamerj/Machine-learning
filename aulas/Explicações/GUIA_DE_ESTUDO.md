@@ -111,4 +111,4 @@ Leia a última linha da mensagem: normalmente ela informa o tipo do problema. Co
 
 ## Depois dos 14 vídeos
 
-Volte ao [roteiro principal](../PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) e comece pela Etapa 1. Siga as etapas na ordem. Quando o roteiro chegar à Etapa 7, abra o [plano detalhado de Machine Learning](../Plano_de_estudos_Machine_Learning.md) e os laboratórios em `machine_learning_pratico/`; eles ensinam os modelos com mais prática, incluindo Titanic e Wine.
+Volte ao [roteiro principal](../../PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) e comece pela Etapa 1. Siga as etapas na ordem. Quando o roteiro chegar à Etapa 7, abra o [plano detalhado de Machine Learning](../../Plano_de_estudos_Machine_Learning.md) e os laboratórios em `machine_learning_pratico/`; eles ensinam os modelos com mais prática, incluindo Titanic e Wine.

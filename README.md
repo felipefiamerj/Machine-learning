@@ -6,7 +6,7 @@ Este README é só a porta de entrada; não é outro plano de estudos. Você nã
 
 1. Abra o [único roteiro principal](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md).
 2. Na seção **AGORA**, continue o curso de vídeo da Programação Dinâmica do ponto em que parou.
-3. Faça uma cópia da prática de cada aula em [aulas](aulas/), seguindo o [guia passo a passo dos vídeos](aulas/GUIA_DE_ESTUDO.md).
+3. Faça uma cópia da prática de cada aula em [aulas](aulas/), seguindo o [guia passo a passo dos vídeos](aulas/Explicações/GUIA_DE_ESTUDO.md).
 4. Quando concluir as 14 aulas, volte ao plano principal e comece a **Etapa 1**. Ele vai orientar a próxima matéria e a prática.
 
 ## Para que serve cada arquivo

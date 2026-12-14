@@ -11,7 +11,7 @@ A meta é aprender a tomar decisões e explicar o que o modelo está fazendo, n�
 3. **Fazer:** executar o laboratório, alterar algo e observar o resultado.
 4. **Explicar:** responder com suas palavras o que fez, por que fez e como avaliou.
 
-Carga sugerida: **10 semanas, 5 a 7 horas por semana**. Se você tiver menos tempo, fazemos uma semana por vez, sem pular etapas. Se ainda não programa em Python, use o guia para iniciantes em aulas/GUIA_DE_ESTUDO.md antes dos laboratórios.
+Carga sugerida: **10 semanas, 5 a 7 horas por semana**. Se você tiver menos tempo, fazemos uma semana por vez, sem pular etapas. Se ainda não programa em Python, use o guia para iniciantes em aulas/Explicações/GUIA_DE_ESTUDO.md antes dos laboratórios.
 
 O projeto prático principal será uma **IA clássica de Machine Learning para classificar a sobrevivência de passageiros do Titanic**. Vamos comparar Naive Bayes, kNN e uma rede neural MLP; limpar e transformar dados; escolher parâmetros sem vazar informação do teste; avaliar o resultado; e salvar o modelo para fazer previsões novas. Na Unidade 3 também repetiremos o desafio do PDF de kNN com o conjunto Wine. Na Unidade 4 faremos agrupamento de passageiros sem usar o rótulo de sobrevivência para criar os grupos.
 
@@ -21,7 +21,7 @@ O projeto prático principal será uma **IA clássica de Machine Learning para c
 
 O curso da Programação Dinâmica é sua primeira trilha. Termine as 14 aulas na ordem em que aparecem no site. Depois, volte ao [roteiro principal de estudos](PLANO_INTEGRADO_FACULDADE_CIENCIA_DE_DADOS_IA.md) e siga as etapas indicadas. Use este cronograma de 10 semanas e os laboratórios quando o roteiro principal chegar à Etapa 7; ele aprofunda os PDFs de Machine Learning e ensina os modelos com mais prática.
 
-O curso informa que tem 14 aulas e cerca de 14 horas de vídeo, e recomenda noções de Python. Como você está começando, não precisa abandonar o curso: faça as aulas conceituais normalmente e use o guia da pasta aulas/GUIA_DE_ESTUDO.md para revisar Python antes das partes com mais código. As aulas longas podem ser divididas em blocos de 25 a 40 minutos.
+O curso informa que tem 14 aulas e cerca de 14 horas de vídeo, e recomenda noções de Python. Como você está começando, não precisa abandonar o curso: faça as aulas conceituais normalmente e use o guia da pasta aulas/Explicações/GUIA_DE_ESTUDO.md para revisar Python antes das partes com mais código. As aulas longas podem ser divididas em blocos de 25 a 40 minutos.
 
 **Em cada vídeo:** assista a um trecho, pause, escreva a ideia com suas palavras, execute o código na sua cópia e mude uma coisa pequena. Anote o resultado e qualquer erro. Salve o caderno de cada aula dentro de aulas/. O arquivo aulas/aula1.ipynb já existe; mantenha-o e continue com novos arquivos sem apagar o que você já fez.
 
@@ -34,7 +34,7 @@ Antes de avançar numa parte de código, confira se você consegue:
 - entender if, for e uma função simples;
 - importar uma biblioteca e localizar a linha indicada numa mensagem de erro.
 
-Se ainda não conseguir algum item, pratique pelo guia em aulas/GUIA_DE_ESTUDO.md e depois retome o vídeo. Não é preciso estudar Python inteiro antes de aprender Machine Learning.
+Se ainda não conseguir algum item, pratique pelo guia em aulas/Explicações/GUIA_DE_ESTUDO.md e depois retome o vídeo. Não é preciso estudar Python inteiro antes de aprender Machine Learning.
 
 ### Onde praticar
 
